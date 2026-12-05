@@ -1,9 +1,56 @@
-build/
-build-debug/
+# Build directories
+[Oo]ut*/
+[Bb]uild*/
+
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Makefile
+
+# IDE directories
 .cache/
-.DS_Store
-.idea/
 .ccls-cache/
-main.dSYM/
-main.cpp
-main
+.idea/
+.vs/
+.vscode/
+
+# Operating system files
+.DS_Store
+.desktop.ini
+vcpkg_installed/
+
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Compiled libraries
+*.lai
+*.la
+*.a
+*.lib
+
+*.so
+*.dylib
+*.dll
+*.so.*
+
+# Compilation artifacts
+*.pdb
+*.ilk
+*.gch
+*.pch
+*.slo
+*.lo
+*.o
+*.obj
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
